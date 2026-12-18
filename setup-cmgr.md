@@ -21,7 +21,7 @@
   - Linux example commands:
   - `$ cd ~/Downloads`
   - `$ wget <url-of-release-tarball>` such as:
-    - `$ wget https://github.com/picoCTF/cmgr/releases/download/v1.2.1/cmgr_linux_amd64.tar.gz`
+    - `$ wget https://github.com/picoCTF/cmgr/releases/download/v3.0.0/cmgr_linux_amd64.tar.gz`
   - `$ tar xzvf cmgr_linux_amd64.tar.gz`
   - Make sure the binaries run:
     - `$ ./cmgr`
@@ -78,15 +78,15 @@
 
       ```terminal
       Added:
-          picoctf/examples/sanity-download
+          academy/examples/sanity-download
       ```
 
-- `$ cmgr playtest picoctf/examples/sanity-download`
+- `$ cmgr playtest academy/examples/sanity-download`
   - This might take a few minutes, it's building a container.
   - Expected output:
 
       ```terminal
-      cmgr: [WARN:  disk quota for picoctf/examples/sanity-download container 'challenge' ignored (disk quotas are not enabled)]
+      cmgr: [WARN:  disk quota for academy/examples/sanity-download container 'challenge' ignored (disk quotas are not enabled)]
       challenge information available at: http://localhost:4242/
       ```
 

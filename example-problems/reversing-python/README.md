@@ -11,7 +11,7 @@
 ## Overview
 
 This problem uses a container as a service host and presents this service
-through a port. This problem is adapted from the live picoGym problem, [Picker-I](https://play.picoctf.org/practice/challenge/400).
+through a port. This problem is adapted from the live picoGym problem, [Picker-I](https://learn.cylabacademy.org/library/400).
 
 This problem can be used as a template for any challenge that needs to host a
 service that players connect to with netcat.
@@ -71,7 +71,7 @@ process goes a long way in being able to determine what is going wrong.
     - `mv Dockerfile.test Dockerfile`
 4. Build the problem with cmgr
       - `cmgr update`
-      - `cmgr playtest picoctf/examples/reversing-python`
+      - `cmgr playtest academy/examples/reversing-python`
       - Expected output:
 
          ```terminal
@@ -83,7 +83,7 @@ process goes a long way in being able to determine what is going wrong.
       by building the container manually with Docker:
 
 5. Build the container manually.
-    - `docker build . --build-arg FLAG=picoCTF{deadbeef}`
+    - `docker build . --build-arg FLAG=academy{deadbeef}`
     - Expected output (tail end):
 
       ```terminal
